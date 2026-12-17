@@ -4,8 +4,9 @@
              x:Class="FindYourPlace.View.HomePage"
              Title="" BackgroundColor="LightBlue" Shell.BackgroundColor="LightBlue">
 
-    <ScrollView BackgroundColor="LightBlue" >
-
+    <Grid RowDefinitions="*,Auto" Padding="0,0,0,20">
+    <ScrollView Grid.Row="0" BackgroundColor="LightBlue" >
+    
         <VerticalStackLayout>
             <Label 
             Text="Welcome to Find Your Place"
@@ -13,7 +14,7 @@
             VerticalOptions="Center" 
             HorizontalOptions="Center"
             HorizontalTextAlignment="Center"
-             Padding="60 0 20 0" />
+             Padding="60, 0, 20, 0" />
 
             <Label
                 Text="Enter your name and avatar so that we can start."
@@ -21,7 +22,7 @@
                 VerticalOptions="Center"
                 HorizontalOptions="Center"
                 HorizontalTextAlignment="Center"
-                 Padding="5 0 20 0"
+                 Padding="5, 0, 20 ,0"
                 />
             <Border Padding="20" StrokeThickness="0">
                 <Image  Source="unsplash.png" WidthRequest="128" HeightRequest="128"  />
@@ -35,7 +36,7 @@
                 </Button.Shadow>
             </Button>
 
-            <Border StrokeShape="RoundRectangle " Padding="10" StrokeThickness="0">
+            <Border StrokeShape="RoundRectangle 12 " Padding="10" StrokeThickness="0">
                 <VerticalStackLayout>
                 <Label
                 Text="Enter your name "
@@ -49,15 +50,14 @@
                 </VerticalStackLayout>
             </Border>
             <Button Text="Save" WidthRequest="100" BackgroundColor="AliceBlue" TextColor="black" BorderColor="Black" BorderWidth="1" >
-                <Button.Shadow>
-                    <Shadow Brush="black"
-                         Offset="0,4"
-                         Radius="8"
-                         Opacity="0.4"/>
-                </Button.Shadow>
-            </Button>
 
-        </VerticalStackLayout>
-    </ScrollView>
-    
+                </Button>
+            </VerticalStackLayout>
+    </ScrollView>  
+        
+         
+        <Button Grid.Row="1" Margin="0,0,0,30" Text="Start Exploring" WidthRequest="200" BackgroundColor="ForestGreen"  TextColor="white" BorderColor="AntiqueWhite"  BorderWidth="1" VerticalOptions="End" >
+
+        </Button>
+    </Grid>
 </ContentPage>

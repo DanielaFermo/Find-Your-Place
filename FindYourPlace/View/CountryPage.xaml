@@ -2,12 +2,25 @@
 <ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              x:Class="FindYourPlace.View.CountryPage"
-             Title="CountryPage">
+             Title="" BackgroundColor="LightBlue" Shell.BackgroundColor="LightBlue">
+
+    <Grid RowDefinitions="Auto,Auto,Auto,*" ColumnDefinitions="*,Auto" Grid.RowSpacing="20" Grid.ColumnSpacing="5" Padding="10" BackgroundColor="LightBlue">
+        <Label Grid.Row="0" Text="Choose a Countrie" FontSize="20" FontAttributes="Bold" HorizontalTextAlignment="Center"></Label>
+        <Image Grid.Row="1" Source="world_map.png" HeightRequest="280"/>
+
+        <SearchBar Grid.Row="2" Grid.Column="0"   Placeholder="Type a country" BackgroundColor="white" />
+        <Button Grid.Row="2" Grid.Column="1"  WidthRequest="50" Text="Go" BackgroundColor="ForestGreen"></Button>
+        <CollectionView Grid.Row="3"  x:Name="ContriesList" BackgroundColor="LightBlue">
+            <CollectionView.ItemTemplate>
+
+                <DataTemplate>
+                    <Label Text="{Binding Name.country}" FontSize="18" Padding="10"/>
+
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+
+    </Grid>
+
     
-    <VerticalStackLayout>
-        <Label 
-            Text="Welcome to .NET MAUI!"
-            VerticalOptions="Center" 
-            HorizontalOptions="Center" />
-    </VerticalStackLayout>
 </ContentPage>

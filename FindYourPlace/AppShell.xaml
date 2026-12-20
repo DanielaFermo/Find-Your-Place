@@ -20,6 +20,13 @@
         Route="CountryPage" 
        />
     <ShellContent
+        Title="CountryDetailPage"
+        ContentTemplate="{DataTemplate view:CountryDetailPage}"
+        Route="CountryDetailPage" 
+       />
+
+
+    <ShellContent
         Title="Quiz"
         ContentTemplate="{DataTemplate view:QuizPage}"
         Route="QuizPage" 

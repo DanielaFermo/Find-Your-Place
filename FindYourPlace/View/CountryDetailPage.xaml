@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="FindYourPlace.View.CountryDetailPage"
+             Title="" BackgroundColor="LightBlue" Shell.BackgroundColor="LightBlue" >
+    <VerticalStackLayout>
+        <Image Source="{Binding Country.flag}" WidthRequest="180"/>
+        <Label Text="{Binding CountryName.name }"/>
+        <Label Text="{Binding CountryName.official }"/>
+        <Grid RowDefinitions="Auto,Auto,Auto,Auto" ColumnDefinitions="*,*" Padding="25">
+
+            <Border Grid.Row="0" Grid.Column="0" BackgroundColor="White" >
+                <VerticalStackLayout>
+                    <Label Text="Capital" TextColor="gray" />
+                    <Label Text="{Binding CountryName.Capital}" TextColor="Black"/>
+                </VerticalStackLayout>
+            </Border>
+
+            <Border Grid.Row="0" Grid.Column="1" BackgroundColor="White" >
+                <VerticalStackLayout>
+                    <Label Text="Region" TextColor="gray" />
+                    <Label Text="{Binding Country.Region}" TextColor="Black"/>
+                </VerticalStackLayout>
+            </Border>
+
+            <Border Grid.Row="1" Grid.Column="0" BackgroundColor="White" >
+                <VerticalStackLayout>
+                    <Label Text="SubRegion" TextColor="gray" />
+                    <Label Text="{Binding Country.Subregion}" TextColor="Black"/>
+                </VerticalStackLayout>
+            </Border>
+
+
+            <Border Grid.Row="1" Grid.Column="1" BackgroundColor="White" >
+                <VerticalStackLayout>
+                    <Label Text="Population" TextColor="gray" />
+                    <Label Text="{Binding Country.Population}" TextColor="Black"/>
+                </VerticalStackLayout>
+            </Border>
+
+            <Border Grid.Row="2" Grid.Column="0" BackgroundColor="White" >
+                <VerticalStackLayout>
+                    <Label Text="Area" TextColor="gray" />
+                    <Label Text="{Binding Country.Area}" TextColor="Black"/>
+                </VerticalStackLayout>
+            </Border>
+
+            <Border Grid.Row="2" Grid.Column="1" BackgroundColor="White" >
+                <VerticalStackLayout>
+                    <Label Text="Currency" TextColor="gray" />
+                    <Label Text="{Binding Country.Capital}" TextColor="Black"/>
+                </VerticalStackLayout>
+            </Border>
+
+            <Border Grid.Row="3" Grid.ColumnSpan="2" BackgroundColor="White" >
+                <VerticalStackLayout>
+                    <Label Text="Language" TextColor="gray" />
+                    <Label Text="{Binding Country.Languages}" TextColor="Black"/>
+                </VerticalStackLayout>
+            </Border>
+        </Grid>
+
+    </VerticalStackLayout>
+</ContentPage>

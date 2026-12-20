@@ -10,11 +10,12 @@
 
         <SearchBar Grid.Row="2" Grid.Column="0"   Placeholder="Type a country" BackgroundColor="white" />
         <Button Grid.Row="2" Grid.Column="1"  WidthRequest="50" Text="Go" BackgroundColor="ForestGreen"></Button>
-        <CollectionView Grid.Row="3"  x:Name="ContriesList" BackgroundColor="LightBlue">
-            <CollectionView.ItemTemplate>
+        <CollectionView Grid.Row="3"  x:Name="CountriesList" BackgroundColor="LightBlue">
+            <!--whith the x:name I will be able to get the information and put it in the app-->
+            <CollectionView.ItemTemplate >
 
-                <DataTemplate>
-                    <Label Text="{Binding Name.Common}" FontSize="18" Padding="10"/>
+                <DataTemplate  >
+                    <Label Margin="2,2,50,2" BackgroundColor="white" Text="{Binding Name.Common}" FontSize="18" Padding="10"/>
 
                 </DataTemplate>
             </CollectionView.ItemTemplate>

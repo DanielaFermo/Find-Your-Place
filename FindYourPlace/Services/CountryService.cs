@@ -26,7 +26,7 @@ namespace FindYourPlace.Services
 
             //if file exists reads it (even if is no internt)
             if (File.Exists(path))
-            {
+            {     
                 json = await File.ReadAllTextAsync(path);
             }
             else

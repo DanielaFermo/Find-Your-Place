@@ -2,11 +2,25 @@
 <ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              x:Class="FindYourPlace.View.Settings"
-             Title="Settings">
-    <VerticalStackLayout>
-        <Label 
-            Text="Welcome to .NET MAUI!"
-            VerticalOptions="Center" 
-            HorizontalOptions="Center" />
-    </VerticalStackLayout>
-</ContentPage>
+             Title="" BackgroundColor="LightBlue" Shell.BackgroundColor="LightBlue" />
+<VerticalStackLayout>
+    <Label Text="User name :" x:Name="userName" />
+    <Image Source="" x:Name="userImg" />
+    <Label Text="Select the theme you would like:"/>
+        <Button Text="Dark"/>
+        <Butotn Text="Light"/>
+    
+    
+    <Picker Title="Select the amount of questions in the quiz :">
+        <Picker.ItemSource>
+            <x:Array Type="{x:Type x:Integer}">
+                <x:Integer>10</x:Integer>
+                <x:Integer>20</x:Integer>
+                <x:Integer>30</x:Integer>
+            </x:Array>
+            </Picker.ItemSource>
+        </Picker>
+        
+    
+    
+</VerticalStackLayout>

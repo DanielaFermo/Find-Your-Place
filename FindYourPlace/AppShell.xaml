@@ -19,11 +19,8 @@
         ContentTemplate="{DataTemplate view:CountryPage}"
         Route="CountryPage" 
        />
-    <ShellContent
-        Title="CountryDetailPage"
-        ContentTemplate="{DataTemplate view:CountryDetailPage}"
-        Route="CountryDetailPage" 
-       />
+
+    
 
 
     <ShellContent
@@ -38,7 +35,7 @@
        />
 
     <ShellContent
-        Title="Setting"
+        Title="Settings"
         ContentTemplate="{DataTemplate view:Settings}"
         Route="Settings" 
        />

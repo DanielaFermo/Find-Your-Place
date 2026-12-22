@@ -58,4 +58,19 @@ public partial class HomePage : ContentPage
 			await DisplayAlertAsync("Error!", "Image not found", "ok");
 		}
 	}
+
+	//onAppering -> will put the user image na name in the screan even after being closed 
+    protected override void OnAppearing()
+    {
+        base.OnAppearing();
+		NameEntry.Text = Preferences.Get("UserName", "");
+		//
+		string path = Preferences.Get("UserPath","");
+		if(path !="" && File.Exists(path))
+		{
+			UserImg.Source = ImageSource.FromFile(path);
+		}
+    }
+
+
 }

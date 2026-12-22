@@ -25,9 +25,9 @@
                  Padding="5, 0, 20 ,0"
                 />
             <Border Padding="20" StrokeThickness="0">
-                <Image  Source="unsplash.png" WidthRequest="128" HeightRequest="128"  />
+                <Image x:Name="UserImg" Source="unsplash.png" WidthRequest="128" HeightRequest="128"  />
             </Border>
-            <Button Text="Choose a picture" WidthRequest="200" BackgroundColor="AliceBlue" TextColor="black" BorderColor="Black" BorderWidth="1" >
+            <Button Clicked="OnChoosePictureClicked" Text="Choose a picture" WidthRequest="200" BackgroundColor="AliceBlue" TextColor="black" BorderColor="Black" BorderWidth="1" >
                 <Button.Shadow>
                     <Shadow Brush="black"
                          Offset="0,4"
@@ -45,11 +45,11 @@
                 HorizontalTextAlignment="Center"
                     Padding="5"
                 />
-                <Entry Placeholder="e.g Daniela" BackgroundColor="White" TextColor="Black" WidthRequest="400"  >
+                <Entry x:Name="NameEntry" Placeholder="e.g Daniela" BackgroundColor="White" TextColor="Black" WidthRequest="400"  >
                 </Entry>
                 </VerticalStackLayout>
             </Border>
-            <Button Text="Save" WidthRequest="100" BackgroundColor="AliceBlue" TextColor="black" BorderColor="Black" BorderWidth="1" >
+            <Button Clicked="OnSaveClicked" Text="Save" WidthRequest="100" BackgroundColor="AliceBlue" TextColor="black" BorderColor="Black" BorderWidth="1" >
 
                 </Button>
             </VerticalStackLayout>

@@ -39,6 +39,7 @@ namespace FindYourPlace.Model
         public long Population { get; set; }
         public CountryFlags Flags { get; set; } = new();//obj so I need to create obj
        //checking the properties if it doesnt come empty or null 
+
         public string CapitalText => Capital.FirstOrDefault() ?? "No Capital";
         public string LanguagesText => Languages.Count > 0 ? string.Join(",", Languages) : "No Languages";
         public string CurrencyText => Currency.Count > 0 ? string.Join(",", Currency.Select(c => c.Name)) : "No currency";

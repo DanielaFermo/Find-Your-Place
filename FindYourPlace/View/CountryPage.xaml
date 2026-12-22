@@ -16,7 +16,6 @@
 
                 <DataTemplate  >
                     <Label Margin="2,2,50,2" BackgroundColor="white" Text="{Binding Name.Common}" FontSize="18" Padding="10"/>
-
                 </DataTemplate>
             </CollectionView.ItemTemplate>
         </CollectionView>

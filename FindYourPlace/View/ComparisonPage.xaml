@@ -6,8 +6,8 @@
     <VerticalStackLayout>
         <Label Text="Pick two countries" TextColor="Grey" />
         <Grid RowDefinitions="*,*" ColumnDefinitions="*,*" ColumnSpacing="15"  RowSpacing="25">
-            <Picker Grid.Row="0" Grid.Column="0" x:Name="picker1" ItemDisplayBinding="{Binding Name.Common}" TextColor="Black" HorizontalTextAlignment="Center" ></Picker>
-            <Picker Grid.Row="0" Grid.Column="1" x:Name="picker2" ItemDisplayBinding="{Binding Name.Common}" TextColor="Black" HorizontalTextAlignment="Center" ></Picker>
+            <Picker SelectedIndexChanged="OnCountryChanged" Grid.Row="0" Grid.Column="0" x:Name="picker1" ItemDisplayBinding="{Binding Name.Common}" TextColor="Black" HorizontalTextAlignment="Center" ></Picker>
+            <Picker SelectedIndexChanged="OnCountryChanged"  Grid.Row="0" Grid.Column="1" x:Name="picker2" ItemDisplayBinding="{Binding Name.Common}" TextColor="Black" HorizontalTextAlignment="Center" ></Picker>
             <Image Source="dotnet_bot.png" Grid.Row="1" Grid.Column="0" x:Name="SelectedCountry1" WidthRequest="80"/>
             <Image Source="dotnet_bot.png" Grid.Row="1" Grid.Column="1" x:Name="SelectedCountry2" WidthRequest="80"/>
         </Grid>

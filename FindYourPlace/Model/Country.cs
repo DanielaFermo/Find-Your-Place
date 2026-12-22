@@ -38,6 +38,10 @@ namespace FindYourPlace.Model
         public List<string> Capital { get; set; } = new(); //it can have 2 languages thats why is a array
         public long Population { get; set; }
         public CountryFlags Flags { get; set; } = new();//obj so I need to create obj
-
+       //checking the properties if it doesnt come empty or null 
+        public string CapitalText => Capital.FirstOrDefault() ?? "No Capital";
+        public string LanguagesText => Languages.Count > 0 ? string.Join(",", Languages) : "No Languages";
+        public string CurrencyText => Currency.Count > 0 ? string.Join(",", Currency.Select(c => c.Name)) : "No currency";
+        public string FlagUrl => string.IsNullOrEmpty(Flags.Png) ? "dotnet_bot.png" : Flags.Png;
     }
 }
